@@ -16,6 +16,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.16",
+          "buildVersion": "16",
+          "date": "2026-12-07T15:12:53Z",
+          "size": 2682758,
+          "downloadURL": "https://github.com/TheCyano/delia-releases/releases/download/v0.1.16/Delia.ipa",
+          "localizedDescription": "Import : l’attente s’affiche dès que vous touchez « Choisir des fichiers », et l’app explique si elle a redémarré pendant la réception des fichiers.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.15",
           "buildVersion": "15",
           "date": "2026-12-07T14:50:11Z",
