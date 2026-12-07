@@ -16,13 +16,22 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "11",
+          "date": "2026-12-07T14:24:42Z",
+          "size": 2681974,
+          "downloadURL": "https://github.com/TheCyano/delia-releases/releases/download/v0.1.11/Delia.ipa",
+          "localizedDescription": "Changer de musique de fond fonctionne maintenant tout de suite.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "10",
           "date": "2026-12-07T13:49:44Z",
           "size": 2681927,
           "downloadURL": "https://github.com/TheCyano/delia-releases/releases/download/v0.1.10/Delia.ipa",
           "localizedDescription": "Première version publiée pour SideStore : imports corrigés dans l’app iPhone.",
-          "minOSVersion": "15.0"
+          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
