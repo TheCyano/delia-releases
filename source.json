@@ -16,6 +16,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.17",
+          "buildVersion": "17",
+          "date": "2026-12-07T15:38:29Z",
+          "size": 2682848,
+          "downloadURL": "https://github.com/TheCyano/delia-releases/releases/download/v0.1.17/Delia.ipa",
+          "localizedDescription": "Son sur iPhone : la musique et les ambiances démarrent dès le premier toucher, même en mode silencieux.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.16",
           "buildVersion": "16",
           "date": "2026-12-07T15:12:53Z",
