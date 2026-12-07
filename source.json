@@ -16,6 +16,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "15",
+          "date": "2026-12-07T14:50:11Z",
+          "size": 2682646,
+          "downloadURL": "https://github.com/TheCyano/delia-releases/releases/download/v0.1.15/Delia.ipa",
+          "localizedDescription": "Changement de musique et d’ambiance corrigé. Import sur iPhone : le bouton « Choisir un dossier » (peu fiable sur iOS) est retiré, et l’app affiche une attente pendant qu’iOS copie les fichiers choisis, avec des conseils pour iCloud.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.11",
           "buildVersion": "11",
           "date": "2026-12-07T14:24:42Z",
