@@ -1,0 +1,35 @@
+{
+  "name": "Délia",
+  "identifier": "com.thecyano.delia.source",
+  "subtitle": "Bibliothèque de livres et livres audio",
+  "iconURL": "https://enchanted-library-gamma.vercel.app/icon-512.png",
+  "tintColor": "#7c8b6a",
+  "apps": [
+    {
+      "name": "Délia",
+      "bundleIdentifier": "com.thecyano.enchantedlibrary",
+      "developerName": "TheCyano",
+      "subtitle": "Lire et écouter vos livres",
+      "localizedDescription": "Votre bibliothèque personnelle de livres numériques (EPUB, PDF) et de livres audio.",
+      "iconURL": "https://enchanted-library-gamma.vercel.app/icon-512.png",
+      "tintColor": "#7c8b6a",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "buildVersion": "10",
+          "date": "2026-12-07T13:49:44Z",
+          "size": 2681927,
+          "downloadURL": "https://github.com/TheCyano/delia-releases/releases/download/v0.1.10/Delia.ipa",
+          "localizedDescription": "Première version publiée pour SideStore : imports corrigés dans l’app iPhone.",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
